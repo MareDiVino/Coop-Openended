@@ -8,7 +8,7 @@ import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@latest/example
 
 // --- 2. MuJoCo Imports (Local) ---
 // These paths go up one level (../) from 'js/' to the 'demo/' folder.
-import { initMujoco, loadSceneFromURL } from '../mujocoUtils.js';
+import { loadSceneFromURL } from '../mujocoUtils.js';
 import load_mujoco from '../mujoco_wasm.js';
 
 // --- 3. Scene Configuration ---
@@ -17,7 +17,8 @@ const mujocoXML = "../environment/coop-openended-v2.xml";
 
 
 // --- 4. Main Application Logic ---
-async function init() {
+// async function init() {
+export async function MuJoCoDemo() {
     try {
         // --- Load MuJoCo WebAssembly ---
         console.log("Loading MuJoCo...");
@@ -99,4 +100,4 @@ async function init() {
 }
 
 // Run the initialization
-init();
+MuJoCoDemo();
